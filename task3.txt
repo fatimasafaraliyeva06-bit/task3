@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-color: white;
+  color: black;
+  margin: 20px;
+}
+
+.title-text {
+  color: blue;
+}
+
+.card {
+  display: inline-block;
+  width: 200px;
+  padding: 10px;
+  margin: 5px;
+  vertical-align: top;
+}
+
+.card-baku {
+  border: 3px solid blue;
+  border-radius: 8px;
+}
+
+.card-sheki {
+  border: 3px dashed red;
+  border-radius: 8px;
+}
+
+.card-gabala {
+  border: 3px solid green;
+  border-radius: 8px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 3px 8px;
+  background-color: black;
+  color: white;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.info-box {
+  background-color: lightgray;
+  border-left: 5px solid blue;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.warning-box {
+  background-color: yellow;
+  border-left: 5px solid orange;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.grid-box {
+  display: inline-block;
+  width: 80px;
+  height: 30px;
+  margin: 3px;
+  text-align: center;
+  line-height: 30px;
+  background-color: white;
+}
+
+.b-dotted { border: 2px dotted green; }
+.b-dashed { border: 2px dashed green; }
+.b-solid { border: 2px solid green; }
+.b-double { border: 4px double green; }
+.b-groove { border: 3px groove green; }
+.b-ridge { border: 3px ridge green; }
+.b-inset { border: 3px inset green; }
+.b-outset { border: 3px outset green; }
+.b-none { border: none; }
+.b-hidden { border: hidden; }
+.b-mix { border-style: dotted dashed solid double; border-color: green; }
+
+.bw-thin { border: thin solid black; }
+.bw-medium { border: medium solid black; }
+.bw-thick { border: thick solid black; }
+.bw-widths { border-style: solid; border-width: 1px 5px 10px 2px; border-color: black; }
+.bw-colors { border-style: solid; border-width: 3px; border-color: red green blue yellow; }
+.bw-bottom { border-bottom: 3px solid red; }
+
+.r-5 { border: 2px solid black; border-radius: 5px; }
+.r-20 { border: 2px solid black; border-radius: 20px; }
+.r-pill { border: 2px solid black; border-radius: 50px; }
+.r-circle { border: 2px solid black; border-radius: 50%; width: 50px; height: 50px; line-height: 50px; }
+.r-leaf { border: 2px solid green; border-radius: 0px 20px 0px 20px; }
+
+.color-container {
+  border: 2px dashed red;
+  padding: 10px;
+}
+
+.color-box {
+  display: inline-block;
+  width: 90px;
+  height: 50px;
+  margin: 3px;
+  color: white;
+  text-align: center;
+  padding-top: 10px;
+}
+
+.c-name { background-color: red; }
+.c-hex { background-color: blue; }
+.c-rgb { background-color: green; }
+.c-hsl { background-color: orange; }
+.c-rgba { background-color: gray; }
+.c-hsla { background-color: black; }
+
+.flag {
+  width: 200px;
+  border: 1px solid black;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+.flag-blue { background-color: blue; height: 40px; }
+.flag-red { background-color: red; height: 40px; }
+.flag-green { background-color: green; height: 40px; }
+
+.bg-box {
+  display: inline-block;
+  width: 100px;
+  height: 50px;
+  margin: 3px;
+  border: 2px solid black;
+  background-color: white;
+  text-align: center;
+  line-height: 50px;
+}
+
+.bg-repeat { background-color: yellow; }
+.bg-repeat-x { background-color: gray; }
+.bg-repeat-y { background-color: gray; }
+.bg-no-repeat { background-color: gray; }
+.bg-shorthand { background-color: orange; }
+
+.op-1 { background-color: red; opacity: 1; display: inline-block; width: 100px; padding: 10px; color: white; text-align: center; }
+.op-2 { background-color: red; opacity: 0.6; display: inline-block; width: 100px; padding: 10px; color: white; text-align: center; }
+.op-3 { background-color: red; opacity: 0.3; display: inline-block; width: 100px; padding: 10px; color: white; text-align: center; }
+.op-4 { background-color: yellow; display: inline-block; width: 100px; padding: 10px; color: black; text-align: center; }
+</style>
+</head>
+<body>
+
+<h2 class="title-text">Top Destinations</h2>
+<hr color="blue" size="3">
+
+<div>
+  <div class="card card-baku">
+    <h3>Baku</h3>
+    <p>The capital on the Caspian Sea, famous for the Flame Towers and the Old City.</p>
+    <span class="tag">Capital</span>
+  </div>
+  <div class="card card-sheki">
+    <h3>Sheki</h3>
+    <p>Home of the Khan's Palace with its beautiful shebeke stained-glass windows.</p>
+    <span class="tag">History</span>
+  </div>
+  <div class="card card-gabala">
+    <h3>Gabala</h3>
+    <p>Green mountains, lakes and cable cars at the foot of the Greater Caucasus.</p>
+    <span class="tag">Nature</span>
+  </div>
+</div>
+
+<div class="info-box">
+  <b>Note:</b> Best time to visit is from April to June or September to October.
+</div>
+<div class="warning-box">
+  <b>Warning:</b> Mountain roads can be closed in winter — check before you travel!
+</div>
+
+<h2 class="title-text">Border Style Gallery</h2>
+<hr color="blue" size="3">
+
+<div>
+  <div class="grid-box b-dotted">dotted</div>
+  <div class="grid-box b-dashed">dashed</div>
+  <div class="grid-box b-solid">solid</div>
+  <div class="grid-box b-double">double</div>
+  <div class="grid-box b-groove">groove</div>
+  <div class="grid-box b-ridge">ridge</div>
+  <div class="grid-box b-inset">inset</div>
+  <div class="grid-box b-outset">outset</div>
+  <div class="grid-box b-none">none</div>
+  <div class="grid-box b-hidden">hidden</div>
+  <div class="grid-box b-mix">mix</div>
+</div>
+
+<h3>Border Width & Sides</h3>
+<div>
+  <div class="grid-box bw-thin">thin</div>
+  <div class="grid-box bw-medium">medium</div>
+  <div class="grid-box bw-thick">thick</div>
+  <div class="grid-box bw-widths">4 widths</div>
+  <div class="grid-box bw-colors">4 colors</div>
+  <div class="grid-box bw-bottom">bottom only</div>
+</div>
+
+<h3>Rounded Borders</h3>
+<div>
+  <div class="grid-box r-5">radius 5px</div>
+  <div class="grid-box r-20">radius 20px</div>
+  <div class="grid-box r-pill">pill</div>
+  <div class="grid-box r-circle">circle</div>
+  <div class="grid-box r-leaf">leaf</div>
+</div>
+
+<h2 class="title-text">Color Lab</h2>
+<hr color="blue" size="3">
+
+<div class="color-container">
+  <div class="color-box c-name">Name<br>red</div>
+  <div class="color-box c-hex">HEX<br>blue</div>
+  <div class="color-box c-rgb">RGB<br>green</div>
+  <div class="color-box c-hsl">HSL<br>orange</div>
+  <div class="color-box c-rgba">RGBA<br>gray</div>
+  <div class="color-box c-hsla">HSLA<br>black</div>
+</div>
+
+<h3>Azerbaijan Flag</h3>
+<div class="flag">
+  <div class="flag-blue"></div>
+  <div class="flag-red"></div>
+  <div class="flag-green"></div>
+</div>
+
+<h2 class="title-text">Background Lab</h2>
+<hr color="blue" size="3">
+
+<div>
+  <div class="bg-box bg-repeat">repeat</div>
+  <div class="bg-box bg-repeat-x">repeat-x</div>
+  <div class="bg-box bg-repeat-y">repeat-y</div>
+  <div class="bg-box bg-no-repeat">no-repeat</div>
+  <div class="bg-box bg-shorthand">shorthand</div>
+</div>
+
+<br>
+
+<div>
+  <div class="op-1">opacity 1</div>
+  <div class="op-2">opacity 0.6</div>
+  <div class="op-3">opacity 0.3</div>
+  <div class="op-4">rgba 0.3</div>
+</div>
+
+</body>
+</html>
